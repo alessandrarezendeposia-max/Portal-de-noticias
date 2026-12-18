@@ -709,10 +709,10 @@
    "itens": [
     {
      "categoria": "OTC / MIPs",
-     "exemplos": "Antigripais, antiácidos, antimicóticos e analgésicos registrados como medicamento",
+     "exemplos": "Com registro de medicamento na Anvisa: Lakesia Medical Esmalte 3 g, LakesiaPES Creme Antifúngico 20 g, Lomecan Creme 3 dias 20 g e Liris Carmelose Sódica 10 mL (clones), Expectovic Xarope Expectorante 120 mL (similar), Expulsatox Adulto e Infantil XPE 100 mL (fitoterápicos clones). Notificação simplificada: LaKesia Antimicótico 30 mL e Proctan (UQ e 25 g c/ 10 luvas). Produtos para saúde: Líris Calm, Líris Power e Pointts Antiverrugas",
      "enquadramento": "Redução de 60% de IBS e CBS",
      "base": "LC 214/2025, art. 133",
-     "texto": "A redução só vale se o produto seguir a sistemática de preços da CMED ou se a empresa firmar compromisso com a União e o CGIBS (art. 133, §2º). MIPs com preço liberado precisam desse compromisso; sem ele, pagam alíquota cheia. A alíquota zero (art. 146, alterado pela LC 227/2026) é restrita a linhas terapêuticas específicas e a compras públicas, o que é improvável para OTC.",
+     "texto": "A redução de 60% aplica-se aos produtos com registro de medicamento na Anvisa; produtos sem registro ficam com a tributação integral. Por isso, Líris Calm, Líris Power e Pointts (produtos para saúde) tendem à alíquota cheia, salvo se constarem do Anexo XII (dispositivos médicos, art. 131) — a confirmar. O enquadramento dos medicamentos de notificação simplificada (LaKesia Antimicótico e Proctan) também deve ser validado. Além do registro, a redução exige que o produto siga a sistemática de preços da CMED ou que a empresa firme compromisso com a União e o CGIBS (art. 133, §2º); MIPs com preço liberado sem esse compromisso pagam alíquota cheia.",
      "cbs": "≈ 4,5%",
      "is": "Não incide",
      "status": "confirmado",
@@ -1797,10 +1797,10 @@
    "itens": [
     {
      "categoria": "OTC / MIP",
-     "exemplos": "Antigripales, antiácidos, antimicóticos y analgésicos registrados como medicamento",
+     "exemplos": "Con registro de medicamento en Anvisa: Lakesia Medical Esmalte 3 g, LakesiaPES Crema Antifúngica 20 g, Lomecan Crema 3 días 20 g y Liris Carmelose Sódica 10 mL (clones), Expectovic Jarabe Expectorante 120 mL (similar), Expulsatox Adulto e Infantil XPE 100 mL (fitoterápicos clones). Notificación simplificada: LaKesia Antimicótico 30 mL y Proctan (UQ y 25 g c/ 10 guantes). Productos para la salud: Líris Calm, Líris Power y Pointts Antiverrugas",
      "enquadramento": "Reducción del 60% de IBS y CBS",
      "base": "LC 214/2025, art. 133",
-     "texto": "La reducción solo aplica si el producto sigue el sistema de precios de la CMED o si la empresa firma un compromiso con la Unión y el CGIBS (art. 133, §2). Los MIP con precio liberado necesitan ese compromiso; sin él, pagan alícuota plena. La alícuota cero (art. 146, modificado por la LC 227/2026) se limita a líneas terapéuticas específicas y compras públicas, algo improbable para OTC.",
+     "texto": "La reducción del 60% aplica a los productos con registro de medicamento en Anvisa; los productos sin registro tienen tributación integral. Por eso, Líris Calm, Líris Power y Pointts (productos para la salud) tienden a la alícuota plena, salvo que consten en el Anexo XII (dispositivos médicos, art. 131) — por confirmar. El encuadramiento de los medicamentos de notificación simplificada (LaKesia Antimicótico y Proctan) también debe validarse. Además del registro, la reducción exige que el producto siga el sistema de precios de la CMED o que la empresa firme un compromiso con la Unión y el CGIBS (art. 133, §2); los MIP con precio liberado sin ese compromiso pagan alícuota plena.",
      "cbs": "≈ 4,5%",
      "is": "No incide",
      "status": "confirmado",
